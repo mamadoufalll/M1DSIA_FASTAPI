@@ -1,0 +1,53 @@
+# Environnements virtuels
+env/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Fichiers sensibles
+.env
+.env.local
+.env.*.local
+nginx/ssl/*.pem
+*.key
+*.crt
+
+# Bases de données locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs et fichiers temporaires
+*.log
+*.tmp
+.DS_Store
+
+# Couverture de code
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Alembic cache (les fichiers .pyc uniquement)
+alembic/__pycache__/
+alembic/versions/__pycache__/
+
+# Docker (fichiers de build temporaires)
+Dockerfile
+docker-compose.yml  # à garder si tu veux versionner, mais on exclut parfois les fichiers de secrets
